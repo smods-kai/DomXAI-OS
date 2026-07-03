@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Environment
+.env
+.env.*
+
+# VS Code
+.vscode/settings.json
+
+# Logs
+logs/
+*.log
+
+# Temp
+temp/
+
+# Database
+database/backups/
+
+# Ollama Models
+models/
+
+# Docker
+docker-data/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+
+# Build
+dist/
+build/
+
+# Docker volumes
+postgres_data/
+ollama_data/
+pgadmin_data/
+
+# IDE
+.idea/
+
+# Python virtual environments
+.envrc
+
+# OS
+*.swp
